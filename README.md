@@ -9,3 +9,5 @@ Before I worked at SAP, I built PrioBike, a [Flutter app](https://github.com/pri
 Before PrioBike, I made money developing apps for iOS and worked on interesting free-time projects like a [Golang-based PoS Blockchain](https://github.com/peerbridge/peerbridge), and was heavily into computer graphics and machine learning building [3Dify](https://github.com/PhilippMatthes/3dify-ios) and [neural greenscreen](https://github.com/PhilippMatthes/neural-greenscreen).
 
 From time to time, you may see new projects pop up on my GitHub, such as [finance dashboard for income/expense analysis](https://github.com/PhilippMatthes/finance-dashboard), a [spotify quiz like HITSTER](https://github.com/PhilippMatthes/spotify-quiz), or even Strudel [music](https://github.com/PhilippMatthes/strudel) and [tools](https://github.com/PhilippMatthes/strudel-tuner). Most of the time, it is because I want to learn new stuff or have fun exploring new topics.
+
+I also have a YouTube channel: https://www.youtube.com/@deepdiveswithphilipp
