@@ -1,4 +1,4 @@
-![Philipp Matthes](GitHubHeader.svg)
+![Philipp Matthes](github.svg)
 
 I currently work as a senior software engineer at [SAP Cloud Infrastructure](https://github.com/sap-cloud-infrastructure) on the [ApeiroRA](https://apeirora.eu/) project. In this project we build an open source cloud stack for Europe which will be donated to the [NeoNephos Foundation](https://neonephos.org/) under the governance of [Linux Foundation Europe](https://linuxfoundation.eu/). Inside this stack, I work at the [CobaltCore](https://github.com/cobaltcore-dev) layer which connects [OpenStack](https://www.openstack.org/) and the Kubernetes-backed [IronCore](https://github.com/ironcore-dev) layer which forms our Bare-Metal Operating System.
 
